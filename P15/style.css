@@ -1,0 +1,121 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #222;
+}
+
+main {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.card {
+    width: 100%;
+    max-width: 350px;
+    margin: auto;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px #00000020;
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: slideUp 0.8s ease;
+}
+
+.project-image {
+    background: #14213d;
+    color: white;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+}
+
+.card-content {
+    padding: 25px;
+    text-align: left;
+}
+
+.card-content p {
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+.skills {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.skills span {
+    background: #e3ecfa;
+    color: #14213d;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+
+.button {
+    display: block;
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+/* Hover and Focus Effects */
+.card:hover,
+.card:focus-within {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px #00000030;
+}
+
+.button:hover,
+.button:focus {
+    background: #2563eb;
+}
+
+.button:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 4px;
+}
+
+/* Keyframe Animation */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .button {
+        animation: none;
+        transition: none;
+    }
+
+    .card:hover,
+    .card:focus-within {
+        transform: none;
+    }
+}

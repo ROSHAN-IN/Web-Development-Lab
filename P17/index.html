@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Dashboard - P17</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Portfolio Project Dashboard</h1>
+        <p>JavaScript Array Methods - P17</p>
+    </header>
+
+    <main class="container">
+
+        <section class="stats">
+            <div class="stat-card">
+                <h2 id="totalProjects">0</h2>
+                <p>Total Projects</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="completedProjects">0</h2>
+                <p>Completed Projects</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="totalHours">0</h2>
+                <p>Total Hours</p>
+            </div>
+        </section>
+
+        <section class="projects">
+            <h2>My Projects</h2>
+            <div id="projectList"></div>
+        </section>
+
+        <section class="operations">
+            <h2>Array Operations</h2>
+
+            <div class="buttons">
+                <button onclick="showAll()">Show All Projects</button>
+
+                <button onclick="showNames()">Show Project Names</button>
+
+                <button onclick="showCompleted()">Completed Projects</button>
+
+                <button onclick="calculateHours()">Calculate Total Hours</button>
+
+                <button onclick="addProject()">Add New Project</button>
+
+                <button onclick="showOriginal()">Original Array</button>
+            </div>
+
+            <div id="result" class="result">
+                Click a button to see the result.
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Web Development Lab | P17</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

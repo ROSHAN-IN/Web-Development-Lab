@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript String Functions - P16</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>JavaScript String Functions</h1>
+    <p class="subtitle">Web Development Lab - P16</p>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>Format Name</h2>
+            <label for="nameInput">Enter your name</label>
+            <input type="text" id="nameInput" placeholder="Roshan kumar pradhan">
+            <button onclick="showName()">Format Name</button>
+            <p id="nameResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>Create Slug</h2>
+            <label for="slugInput">Enter a title</label>
+            <input type="text" id="slugInput" placeholder="My Portfolio">
+            <button onclick="showSlug()">Create Slug</button>
+            <p id="slugResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>Truncate Text</h2>
+            <label for="textInput">Enter your text</label>
+            <input type="text" id="textInput" placeholder="Hello World">
+            <label for="lengthInput">Maximum length</label>
+            <input type="number" id="lengthInput" min="0" value="8">
+            <button onclick="showTruncate()">Truncate Text</button>
+            <p id="textResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>Mask Email</h2>
+            <label for="emailInput">Enter your email</label>
+            <input type="email" id="emailInput" placeholder="roshan@gmail.com">
+            <button onclick="showEmail()">Mask Email</button>
+            <p id="emailResult" class="result"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Web Development Lab | P16</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
