@@ -1,21 +1,46 @@
+
 # Web Development Lab
 
-This repository contains my Web Development Lab practicals.
-
 ## Student Details
-Name: Roshan Kumar Pradhan
-Course: Computer Science (AI and ML)
-College: Bosscoder School of Technology
+- Name: Roshan Kumar Pradhan
+- Course: Computer Science and Engineering
+
+## About
+This repository contains all Web Development Lab
+practicals from P1 to P17.
 
 ## Practicals
-- P1: Project Folder and Terminal Navigation
-- P2: Portfolio Repo with Initial Commit
-- P3: Feature Branch Git Workflow
-- P4: GitHub README and Version Tags
+
+| Practical | Status |
+|-----------|--------|
+| [P1](./P1/) | Completed |
+| [P2](./P2/) | Completed |
+| [P3](./P3/) | Completed |
+| [P4](./P4/) | Completed |
+| [P5](./P5/) | Completed |
+| [P6](./P6/) | Completed |
+| [P7](./P7/) | Completed |
+| [P8](./P8/) | Completed |
+| [P9](./P9/) | Completed |
+| [P10](./P10/) | Completed |
+| [P11](./P11/) | Completed |
+| [P12](./P12/) | Completed |
+| [P13](./P13/) | Completed |
+| [P14 - Responsive Website](./P14/) | Lighthouse verification pending |
+| [P15 - Animated Portfolio Card](./P15/) | Completed |
+| [P16 - String Functions](./P16/) | Completed |
+| [P17 - Array Methods](./P17/) | Completed |
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- Git and GitHub
 
 ## Tools Used
-- VS Code
-- Git
-- GitHub
-- HTML
-- CSS
+- Visual Studio Code
+- Google Chrome
+- Google Lighthouse
+
+## Institution
+Bosscoder School of Technology
